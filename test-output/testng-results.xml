@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-29T19:27:44 IST" name="Suite" finished-at="2026-01-29T19:27:52 IST" duration-ms="7782">
+    <groups>
+      <group name="regression">
+        <method signature="TestNg_class.validcren()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" name="validcren" class="TestNg.TestNg_class"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TestNg_class.invalidcren()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" name="invalidcren" class="TestNg.TestNg_class"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-01-29T19:27:44 IST" name="login with chrome" finished-at="2026-01-29T19:27:52 IST" duration-ms="7782">
+      <class name="TestNg.TestNg_class">
+        <test-method is-config="true" signature="browser_setup(java.lang.String)[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:44 IST" name="browser_setup" finished-at="2026-01-29T19:27:47 IST" duration-ms="2401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browser_setup -->
+        <test-method is-config="true" signature="lunchpage()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:47 IST" name="lunchpage" finished-at="2026-01-29T19:27:50 IST" duration-ms="2895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lunchpage -->
+        <test-method signature="invalidcren()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:50 IST" name="invalidcren" finished-at="2026-01-29T19:27:50 IST" duration-ms="714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidcren -->
+        <test-method is-config="true" signature="takescreenshot()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:50 IST" name="takescreenshot" finished-at="2026-01-29T19:27:50 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takescreenshot -->
+        <test-method is-config="true" signature="lunchpage()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:50 IST" name="lunchpage" finished-at="2026-01-29T19:27:51 IST" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lunchpage -->
+        <test-method signature="validcren()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:51 IST" name="validcren" finished-at="2026-01-29T19:27:51 IST" duration-ms="634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validcren -->
+        <test-method is-config="true" signature="takescreenshot()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:51 IST" name="takescreenshot" finished-at="2026-01-29T19:27:52 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takescreenshot -->
+        <test-method is-config="true" signature="teard()[pri:0, instance:TestNg.TestNg_class@2002fc1d]" started-at="2026-01-29T19:27:52 IST" name="teard" finished-at="2026-01-29T19:27:52 IST" duration-ms="384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teard -->
+      </class> <!-- TestNg.TestNg_class -->
+    </test> <!-- login with chrome -->
+  </suite> <!-- Suite -->
+</testng-results>
